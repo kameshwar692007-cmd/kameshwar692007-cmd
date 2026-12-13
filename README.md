@@ -1,251 +1,131 @@
 <div align="center">
 
-<!-- Animated Typing Banner -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Kameshwar+M+%F0%9F%91%8B;AI+%26+Data+Science+Student;Backend+Developer+%7C+Problem+Solver;Open+Source+Contributor+%F0%9F%8C%9F;Building+the+Future%2C+One+Commit+at+a+Time" alt="Typing SVG" /></a>
+# Kameshwar M
 
-<br/>
+**AI/ML & Backend Developer · Inference Engineering · Problem Solving**
 
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=kameshwar693007-cmd&label=Profile+Views&color=00d4ff&style=flat-square" alt="Profile Views" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/kameshwar692007-cmd?label=Followers&style=flat-square&color=00d4ff" alt="Followers" />
+Building practical software, exploring applied AI, and learning how reliable systems are designed and deployed.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kameshwar-m-2007-9-6-cit)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/kameshwar_m)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kameshwar692007-cmd)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kameshwar692007@gmail.com)
 
----
-
-## 🧠 About Me
-
-```python
-class Kameshwar:
-    name        = "Kameshwar M"
-    role        = ["B.Tech AI & Data Science Student", "Backend Developer",
-                   "Open Source Contributor", "Problem Solver"]
-    university  = "B.Tech Artificial Intelligence & Data Science"
-    year        = "1st Year"
-    gpa         = 8.5
-    languages   = ["Python", "C++", "JavaScript", "SQL", "Japanese 🇯🇵"]
-    
-    passions    = ["Software Engineering", "Backend Development",
-                   "AI & Machine Learning", "Open Source", "Hackathons"]
-    
-    currently   = "Building cool projects & contributing to Open Source 🚀"
-    fun_fact    = "I score 148/180 on JLPT N5 Mock Tests! 日本語を勉強しています"
-    
-    def greet(self):
-        return "Let's build something amazing together! 💡"
-```
-
----
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kameshwar-m-2007-9-6-cit)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/kameshwar_m)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kameshwar692007-cmd)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kameshwar692007@gmail.com)
-
+<img src="https://komarev.com/ghpvc/?username=kameshwar692007-cmd&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## About
 
-<div align="center">
+I'm a B.Tech Artificial Intelligence and Data Science student at **Chennai Institute of Technology** interested in backend engineering, applied machine learning, and inference systems.
+
+I enjoy taking projects from an idea to a working application, understanding the engineering decisions behind them, and collaborating with teams to ship useful products.
+
+- **Current roles:** Team Lead at Annexra · Inference Engineer Intern at Tamil Nadu Volunteers
+- **Focus areas:** Backend development, AI/ML applications, model inference, and problem solving
+- **Competitive programming:** 400+ problems solved on LeetCode
+- **Community:** GirlScript Summer of Code contributor, Tezos Nexus CIT, and GDG on Campus
+- **Currently exploring:** Lightweight LLM deployment, API design, and scalable backend fundamentals
+
+## Experience
+
+### Team Lead — Annexra
+- Lead a team of interns across technical and non-technical work.
+- Coordinate development and project delivery across multiple products.
+- Contribute to backend development, project execution, and technical reviews.
+
+### Inference Engineer Intern — Tamil Nadu Volunteers
+- Working on the feasibility and implementation of a cost-conscious AI chatbot MVP.
+- Exploring local LLM inference and API integration using DeepSeek-R1 Distill, llama.cpp, Flask, and React.
+- Focusing on a practical prototype that can be evaluated before future scaling.
+
+## Selected Projects
+
+| Project | What it does | Technologies |
+|---|---|---|
+| [TNV AI Chatbot](https://github.com/kameshwar692007-cmd/TNV-ai-chatbot) | Lightweight chatbot MVP using a locally hosted language model and an authenticated API. | Python, Flask, React, llama.cpp |
+| [EQUI-LOAN](https://github.com/kameshwar692007-cmd/EQUI-LOAN) | Machine-learning framework exploring loan-risk prediction, model calibration, fairness evaluation, and confidence-based abstention. | Python, Scikit-learn, LightGBM, XGBoost |
+| [Nomad's Province](https://github.com/kameshwar692007-cmd/NOMADS-WEBSITE) | Web platform for an esports, game-development, creator, and campus community. | React, Vite, Supabase |
+| [Aarogya File](https://github.com/kameshwar692007-cmd/Aarogya-File) | Digital health-record organiser with document processing and AI-assisted features. | React, FastAPI, OCR, Firebase |
+| [Zero Dump](https://github.com/kameshwar692007-cmd/ZERO-DUMP) | Community-focused waste-management platform for reporting dumping and finding disposal resources. | Python, Firebase, Supabase |
+
+## Skills
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Frontend**
+**Backend, databases & APIs**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-**Backend**
+**AI/ML & developer tools**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Antigravity](https://img.shields.io/badge/antigravity-FF6C37?style=for-the-badge&logo=antigravity&logoColor=white)
-
-</div>
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kameshwar692007-cmd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&rank_icon=github" width="48%" alt="GitHub Stats" />
-&nbsp;
+<img src="https://github-readme-stats.vercel.app/api?username=kameshwar692007-cmd&show_icons=true&hide_border=true&theme=transparent" width="48%" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com?user=kameshwar692007-cmd&hide_border=true&theme=transparent" width="48%" alt="GitHub contribution streak" />
 
-<img
-  src="https://streak-stats.demolab.com?user=kameshwar692007-cmd&theme=tokyonight&hide_border=true&background=0d1117"
-  width="48%"
-  alt="GitHub Streak"
-/>
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kameshwar692007-cmd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9&langs_count=8" width="50%" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kameshwar692007-cmd&layout=compact&hide_border=true&theme=transparent" width="48%" alt="Most used languages" />
 
 </div>
 
----
-
-## ⚡ LeetCode Achievements
+## LeetCode
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/kameshwar_m?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="60%"/>
+<img src="https://leetcard.jacoblin.cool/kameshwar_m?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode profile statistics" width="75%" />
 
 </div>
 
-<br/>
+| Metric | Current record |
+|---|---:|
+| Problems solved | **400+** |
+| Contest rating | **1700+** |
 
-<div align="center">
+[View my LeetCode profile](https://leetcode.com/kameshwar_m)
 
-| 🏆 Achievement | 🎯 Details |
-|:---:|:---:|
-| 🔢 **Problems Solved** | 300+ |
-| 📈 **Contest Rating** | 1736 |
-| 🔥 **50 Days Badge** | ✅ Earned |
-| 💯 **100 Days Badge** | ✅ Earned |
-| 📅 **May Monthly Badge** | ✅ Earned |
+## Achievements & Programs
 
-</div>
+- **3× National Hackathon Finalist**
+- **NVIDIA 6G Developer Program** — selected participant
+- **GirlScript Summer of Code 2026** — contributor
+- **EduSkills Siemens Data Science Master Internship**
+- **JLPT N5** — certified
 
----
+## Education
 
-## 🚀 Projects
+**B.Tech — Artificial Intelligence and Data Science**  
+Chennai Institute of Technology
 
-<div align="center">
-
-| 🗂️ Project | 💡 Description | 🔧 Stack |
-|---|---|---|
-| 🏫 **Campus Event Hub** | Centralized platform for managing and discovering campus events | Node.js · Express · PostgreSQL |
-| ♻️ **Zero Dump** | Smart waste management & sustainability tracking system | Python · Supabase · Firebase |
-| 🏥 **Arogya File** | Digital health records management for accessible healthcare | Node.js · PostgreSQL · Express |
-| 🎮 **Tetris Game** | Classic Tetris built from scratch with modern UI | JavaScript · HTML5 · CSS3 |
-| 🤖 **MCP Project** | AI-powered tool integration using Model Context Protocol | Python · AI/ML |
-
-</div>
-
----
-
-## 🌍 Open Source Contributions
-
-<div align="center">
-
-```
-     ██████╗  ███████╗ ███████╗  ██████╗   ██████╗
-    ██╔════╝  ██╔════╝ ██╔════╝ ██╔═══██╗ ██╔════╝
-██║  ███╗ ███████╗ ███████╗ ██║   ██║ ██║
-██║   ██║ ╚════██║ ╚════██║ ██║   ██║ ██║
-    ╚██████╔╝ ███████║ ███████║ ╚██████╔╝ ╚██████╗
-     ╚═════╝  ╚══════╝ ╚══════╝  ╚═════╝   ╚═════╝
-          GirlScript Summer of Code 2026
-```
-
-</div>
-
-- 🌸 **GirlScript Summer of Code (GSSoC) 2026** — Active Contributor
-- 🤝 Contributing to real-world open-source projects
-- 💬 Collaborating with developers globally
-- 🛠️ Solving issues, reviewing code, and writing documentation
-
----
-
-## 🏅 Hackathons
-
-<div align="center">
-
-| 🏆 Hackathon | 📅 Year | 🎯 Theme |
-|---|---|---|
-| ⚡ **AI EthAum 2026** | 2026 | Ethical AI & Innovation |
-| 💡 **Innovation Challenge** | 2025 | Problem Solving |
-| 🌐 **Tech Spirit (GDG)** | 2025 | Google Developer Group |
-| 🚔 **Kaval Hackathon** | 2025 | Public Safety & Tech |
-| 🔨 **Buildathon** | 2025 | Build & Ship Fast |
-
-</div>
-
----
-
-## 🏆 Achievements & Certifications
-
-<div align="center">
-
-| 🎖️ Achievement | 📋 Details |
-|---|---|
-| 🎓 **Academic GPA** | 8.5 / 10.0 |
-| 🇯🇵 **JLPT N5 Mock** | 148 / 180 |
-| 💼 **EduSkills Internship** | Siemens Data Science Master Program |
-| 🌸 **GSSoC 2026** | Open Source Contributor |
-
-</div>
-
----
-
-## 🎯 Current Goals
-
-```
- [█████████░] 90% — Master Backend Architecture with Node.js & PostgreSQL
- [███████░░░] 70% — Crack LeetCode Rating 2000+
- [██████░░░░] 60% — Complete JLPT N5 Certification
- [████░░░░░░] 40% — Build & Deploy 2 Full-Stack Projects
- [██░░░░░░░░] 20% — Land a Backend / AI Internship for 2026
-```
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kameshwar692007-cmd&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="95%" />
-
-</div>
-
----
-
-## 🌟 Random Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" width="70%" />
-
-</div>
+**GPA: 8.7 / 10.0**
 
 ---
 
 <div align="center">
 
-### 🚀 *"Code is not just logic — it's a craft. Build with purpose, ship with pride."*
+I'm always interested in building useful products, learning from other engineers, and collaborating on meaningful projects.
 
-<br/>
-
-**Kameshwar M** · AI & Data Science · Backend Developer · Open Source Enthusiast
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer&animation=twinkling" width="100%" />
+**Let's connect and build something useful.**
 
 </div>
