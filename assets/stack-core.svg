@@ -1,0 +1,83 @@
+<svg width="410" height="232" viewBox="0 0 410 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical Stack">
+  <style>
+  :root {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  text {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono {
+    font-family: var(--font-mono);
+  }
+  @keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+  }
+  @keyframes pulseRing {
+    0% { opacity: 0.7; r: 3.5; }
+    100% { opacity: 0; r: 9; }
+  }
+  @keyframes flowTrace {
+    0% { stroke-dashoffset: 240; }
+    100% { stroke-dashoffset: 0; }
+  }
+  @keyframes shimmerBar {
+    0%, 100% { opacity: 0.9; }
+    50% { opacity: 0.45; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+    .stack-card { fill: #11161E; stroke: #2B333F; stroke-width: 1; }
+    .col-title { font-size: 11.5px; font-weight: 700; fill: #E6EDF3; letter-spacing: 0.7px; }
+    .item-pill { fill: #161E29; stroke: #252E3A; stroke-width: 1; }
+    .item-txt { font-size: 12px; fill: #D1D5DB; }
+  </style>
+  <rect x="0.5" y="0.5" width="409" height="231" rx="12" class="stack-card" />
+  
+  <g transform="translate(16, 14)">
+    <rect x="0" y="4" width="3" height="16" rx="1.5" fill="#22D3EE" />
+    <text x="10" y="16" class="mono col-title">LANGUAGES</text>
+    <line x1="0" y1="34" x2="184" y2="34" stroke="#212832" stroke-width="1" />
+    
+    <rect x="0" y="56" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="68.5" r="3.2" fill="#3776AB" />
+    <text x="22" y="72.5" class="mono item-txt">Python</text>
+    <rect x="0" y="87" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="99.5" r="3.2" fill="#F7DF1E" />
+    <text x="22" y="103.5" class="mono item-txt">JavaScript</text>
+    <rect x="0" y="118" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="130.5" r="3.2" fill="#3178C6" />
+    <text x="22" y="134.5" class="mono item-txt">TypeScript</text>
+    <rect x="0" y="149" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="161.5" r="3.2" fill="#00599C" />
+    <text x="22" y="165.5" class="mono item-txt">C++</text>
+    <rect x="0" y="180" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="192.5" r="3.2" fill="#4479A1" />
+    <text x="22" y="196.5" class="mono item-txt">SQL</text>
+  </g>
+  <g transform="translate(210, 14)">
+    <rect x="0" y="4" width="3" height="16" rx="1.5" fill="#3B82F6" />
+    <text x="10" y="16" class="mono col-title">BACKEND &amp; APIS</text>
+    <line x1="0" y1="34" x2="184" y2="34" stroke="#212832" stroke-width="1" />
+    
+    <rect x="0" y="56" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="68.5" r="3.2" fill="#009688" />
+    <text x="22" y="72.5" class="mono item-txt">FastAPI</text>
+    <rect x="0" y="87" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="99.5" r="3.2" fill="#E6EDF3" />
+    <text x="22" y="103.5" class="mono item-txt">Flask</text>
+    <rect x="0" y="118" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="130.5" r="3.2" fill="#339933" />
+    <text x="22" y="134.5" class="mono item-txt">Node.js</text>
+    <rect x="0" y="149" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="161.5" r="3.2" fill="#9CA3AF" />
+    <text x="22" y="165.5" class="mono item-txt">Express</text>
+    <rect x="0" y="180" width="184" height="25" rx="6" class="item-pill" />
+    <circle cx="12" cy="192.5" r="3.2" fill="#3B82F6" />
+    <text x="22" y="196.5" class="mono item-txt">REST / Auth</text>
+  </g>
+</svg>

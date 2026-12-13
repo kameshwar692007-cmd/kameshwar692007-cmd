@@ -1,0 +1,56 @@
+<svg width="410" height="178" viewBox="0 0 410 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LeetCode Daily Streak Stats">
+  <style>
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    text { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+    .mono { font-family: var(--font-mono); }
+    .card { fill: #0D1117; stroke: #2B333F; stroke-width: 1; }
+    .hdr { font-size: 11px; font-weight: 700; fill: #F59E0B; letter-spacing: 0.9px; }
+    .num { font-size: 26px; font-weight: 800; fill: #F0F6FC; }
+    .cur-num { font-size: 26px; font-weight: 800; fill: #F0F6FC; }
+    .lbl { font-size: 11.5px; font-weight: 600; fill: #C9D1D9; }
+    .cur-lbl { font-size: 11.5px; font-weight: 700; fill: #F59E0B; }
+    .sub { font-size: 10px; fill: #8B949E; }
+    @keyframes ringPulse {
+      0%, 100% { stroke-opacity: 1; }
+      50% { stroke-opacity: 0.55; }
+    }
+    .streak-ring { animation: ringPulse 2.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .streak-ring { animation: none !important; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="409" height="177" rx="12" class="card" />
+
+  <!-- Top Header -->
+  <text x="18" y="25" class="mono hdr">LEETCODE DAILY STREAK</text>
+  <text x="392" y="25" text-anchor="end" class="mono sub">965 submissions (1Y)</text>
+  <line x1="18" y1="35" x2="392" y2="35" stroke="#1F2733" stroke-width="1" />
+
+  <!-- Left Column: Active Days -->
+  <text x="72" y="88" text-anchor="middle" class="num">272</text>
+  <text x="72" y="114" text-anchor="middle" class="lbl">Active Days</text>
+  <text x="72" y="132" text-anchor="middle" class="sub">Dec 14, 2025 - Dec 13, 2026</text>
+
+  <line x1="138" y1="54" x2="138" y2="154" stroke="#212832" stroke-width="1" />
+
+  <!-- Center Column: Current Streak Ring -->
+  <circle cx="205" cy="84" r="31" stroke="#2B333F" stroke-width="4.5" fill="none" />
+  <circle cx="205" cy="84" r="31" stroke="#F59E0B" stroke-width="4.5" stroke-dasharray="155 45" stroke-linecap="round" transform="rotate(-110 205 84)" fill="none" class="streak-ring" />
+  <!-- Flame badge -->
+  <circle cx="205" cy="53" r="8" fill="#0D1117" />
+  <path d="M205 46.5 C207 49 209 51 209 53.5 C209 55.8 207.2 57.5 205 57.5 C202.8 57.5 201 55.8 201 53.5 C201 51.8 202 50.2 203.2 49 C203.4 50.5 204.2 51.2 204.2 51.2 C204.2 51.2 204 48.5 205 46.5 Z" fill="#F59E0B" />
+  <text x="205" y="93" text-anchor="middle" class="cur-num">7</text>
+  <text x="205" y="136" text-anchor="middle" class="cur-lbl">Current Streak</text>
+  <text x="205" y="153" text-anchor="middle" class="sub">Dec 07 - Dec 13</text>
+
+  <line x1="272" y1="54" x2="272" y2="154" stroke="#212832" stroke-width="1" />
+
+  <!-- Right Column: Longest Streak -->
+  <text x="338" y="88" text-anchor="middle" class="num">76</text>
+  <text x="338" y="114" text-anchor="middle" class="lbl">Longest Streak</text>
+  <text x="338" y="132" text-anchor="middle" class="sub">Mar 27 - Jun 10</text>
+</svg>

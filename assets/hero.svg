@@ -1,43 +1,29 @@
-<svg width="880" height="275" viewBox="0 0 880 275" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kameshwar M — AI/ML and Backend Engineer">
+<svg width="560" height="278" viewBox="0 0 560 278" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kameshwar M — AI/ML and Backend Engineer">
   <defs>
-    <linearGradient id="heroBg" x1="0" y1="0" x2="880" y2="275" gradientUnits="userSpaceOnUse">
+    <linearGradient id="heroBg" x1="0" y1="0" x2="560" y2="278" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1017" />
       <stop offset="55%" stop-color="#0F1724" />
       <stop offset="100%" stop-color="#0B1520" />
     </linearGradient>
-    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(340 220)">
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(490 40) rotate(135) scale(260 180)">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
       <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#22D3EE" />
       <stop offset="50%" stop-color="#3B82F6" />
       <stop offset="100%" stop-color="#10B981" />
     </linearGradient>
-    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+    <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45" />
     </pattern>
     <clipPath id="heroClip">
-      <rect x="0.5" y="0.5" width="879" height="274" rx="14" />
+      <rect x="0.5" y="0.5" width="559" height="277" rx="14" />
     </clipPath>
   </defs>
   <style>
   :root {
-    --bg: #0D1117;
-    --surface: #131922;
-    --surface-2: #161E29;
-    --border: #2B333F;
-    --border-accent: #1F4E5F;
-    --text-primary: #F0F6FC;
-    --text-secondary: #9CA3AF;
-    --text-muted: #6E7681;
-    --cyan: #22D3EE;
-    --blue: #3B82F6;
-    --emerald: #10B981;
-    --indigo: #818CF8;
-    --amber: #F59E0B;
-    --pink: #F472B6;
     --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   }
@@ -53,15 +39,15 @@
     50% { opacity: 0.45; transform: scale(0.85); }
   }
   @keyframes pulseRing {
-    0% { opacity: 0.7; r: 4; }
-    100% { opacity: 0; r: 10; }
+    0% { opacity: 0.7; r: 3.5; }
+    100% { opacity: 0; r: 9; }
   }
   @keyframes flowTrace {
     0% { stroke-dashoffset: 240; }
     100% { stroke-dashoffset: 0; }
   }
   @keyframes shimmerBar {
-    0%, 100% { opacity: 0.85; }
+    0%, 100% { opacity: 0.9; }
     50% { opacity: 0.45; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -69,81 +55,77 @@
   }
 
     .hero-frame { fill: url(#heroBg); stroke: #2B333F; stroke-width: 1; }
-    .eyebrow-text { font-size: 11.5px; fill: #8B949E; letter-spacing: 0.4px; }
+    .eyebrow-text { font-size: 11px; fill: #8B949E; }
     .status-pill { fill: rgba(16, 185, 129, 0.12); stroke: rgba(16, 185, 129, 0.35); stroke-width: 1; }
-    .status-text { font-size: 10.5px; font-weight: 600; fill: #34D399; letter-spacing: 0.6px; }
-    .status-dot { fill: #10B981; transform-origin: 622px 35px; animation: pulseDot 2.2s ease-in-out infinite; }
+    .status-text { font-size: 10px; font-weight: 700; fill: #34D399; letter-spacing: 0.4px; }
+    .status-dot { fill: #10B981; transform-origin: 344px 33px; animation: pulseDot 2.2s ease-in-out infinite; }
     .status-ring { fill: none; stroke: #10B981; stroke-width: 1.2; animation: pulseRing 2.2s ease-out infinite; }
-    .hero-name { font-size: 38px; font-weight: 800; fill: #F0F6FC; letter-spacing: -0.8px; }
-    .hero-role { font-size: 14.5px; font-weight: 600; fill: #22D3EE; letter-spacing: 0.3px; }
-    .hero-bio { font-size: 13.5px; fill: #9CA3AF; }
-    .metric-val { font-size: 17px; font-weight: 700; fill: #F0F6FC; }
-    .metric-lbl { font-size: 11px; fill: #8B949E; }
-    .trace-bg { stroke: #1E293B; stroke-width: 1.5; fill: none; }
-    .trace-anim { stroke: url(#accentGrad); stroke-width: 1.8; stroke-dasharray: 40 200; stroke-linecap: round; fill: none; animation: flowTrace 4.5s linear infinite; }
-    .node { fill: #0D1117; stroke: #22D3EE; stroke-width: 1.5; }
+    .hero-name { font-size: 34px; font-weight: 800; fill: #F0F6FC; letter-spacing: -0.7px; }
+    .hero-role { font-size: 13.5px; font-weight: 600; fill: #22D3EE; }
+    .hero-bio { font-size: 13.5px; fill: #B1BAC4; }
+    .metric-val { font-size: 16.5px; font-weight: 800; fill: #F0F6FC; }
+    .metric-lbl { font-size: 10.5px; fill: #8B949E; }
+    .trace-bg { stroke: #1E293B; stroke-width: 1.4; fill: none; }
+    .trace-anim { stroke: url(#accentGrad); stroke-width: 1.6; stroke-dasharray: 40 200; stroke-linecap: round; fill: none; animation: flowTrace 4.5s linear infinite; }
+    .node { fill: #0D1117; stroke: #22D3EE; stroke-width: 1.4; }
   </style>
 
   <g clip-path="url(#heroClip)">
-    <rect x="0.5" y="0.5" width="879" height="274" rx="14" class="hero-frame" />
-    <rect x="0" y="0" width="880" height="275" fill="url(#gridPattern)" />
-    <rect x="0" y="0" width="880" height="275" fill="url(#cyanGlow)" />
-    <rect x="0" y="0" width="880" height="2.5" fill="url(#accentGrad)" />
+    <rect x="0.5" y="0.5" width="559" height="277" rx="14" class="hero-frame" />
+    <rect x="0" y="0" width="560" height="278" fill="url(#gridPattern)" />
+    <rect x="0" y="0" width="560" height="278" fill="url(#cyanGlow)" />
+    <rect x="0" y="0" width="560" height="2.5" fill="url(#accentGrad)" />
 
-    <!-- Right-side inference telemetry graphic -->
-    <g opacity="0.9">
-      <path d="M 650 110 L 710 110 L 735 85 L 810 85 L 835 110 L 860 110" class="trace-bg" />
-      <path d="M 650 110 L 710 110 L 735 85 L 810 85 L 835 110 L 860 110" class="trace-anim" />
-      <path d="M 670 142 L 725 142 L 750 165 L 820 165 L 845 142" class="trace-bg" />
-      <path d="M 670 142 L 725 142 L 750 165 L 820 165 L 845 142" class="trace-anim" style="animation-delay: -1.8s" />
-      <circle cx="710" cy="110" r="3.5" class="node" />
-      <circle cx="810" cy="85" r="3.5" class="node" />
-      <circle cx="750" cy="165" r="3.5" class="node" />
-      <circle cx="820" cy="165" r="3.5" class="node" />
+    <!-- Subtle right trace -->
+    <g opacity="0.85">
+      <path d="M 430 98 L 465 98 L 482 80 L 526 80 L 542 98" class="trace-bg" />
+      <path d="M 430 98 L 465 98 L 482 80 L 526 80 L 542 98" class="trace-anim" />
+      <circle cx="465" cy="98" r="3" class="node" />
+      <circle cx="526" cy="80" r="3" class="node" />
     </g>
 
     <!-- Top Terminal Bar -->
-    <circle cx="34" cy="35" r="4.5" fill="#EF4444" opacity="0.85" />
-    <circle cx="49" cy="35" r="4.5" fill="#F59E0B" opacity="0.85" />
-    <circle cx="64" cy="35" r="4.5" fill="#10B981" opacity="0.85" />
-    <text x="82" y="39" class="mono eyebrow-text">~/kameshwar-m/readme.md</text>
+    <circle cx="24" cy="33" r="4" fill="#EF4444" opacity="0.85" />
+    <circle cx="38" cy="33" r="4" fill="#F59E0B" opacity="0.85" />
+    <circle cx="52" cy="33" r="4" fill="#10B981" opacity="0.85" />
+    <text x="68" y="37" class="mono eyebrow-text">~/kameshwar-m</text>
 
-    <!-- Open to work status pill -->
-    <rect x="606" y="23" width="246" height="24" rx="12" class="status-pill" />
-    <circle cx="622" cy="35" r="4" class="status-ring" />
-    <circle cx="622" cy="35" r="3.5" class="status-dot" />
-    <text x="634" y="38.8" class="mono status-text">OPEN TO SWE &amp; AI/ML ROLES</text>
+    <!-- Status Pill -->
+    <rect x="330" y="21" width="210" height="24" rx="12" class="status-pill" />
+    <circle cx="344" cy="33" r="3.5" class="status-ring" />
+    <circle cx="344" cy="33" r="3" class="status-dot" />
+    <text x="354" y="36.8" class="mono status-text">OPEN TO SWE &amp; AI/ML ROLES</text>
 
     <!-- Identity -->
-    <text x="32" y="102" class="hero-name">KAMESHWAR M</text>
-    <text x="34" y="130" class="mono hero-role">AI/ML &amp; Backend Engineer  ·  Inference Systems  ·  Team Lead</text>
-    <text x="34" y="158" class="hero-bio">Designing low-latency local LLM pipelines, calibrated ML frameworks, and reliable backend APIs.</text>
-    <text x="34" y="178" class="hero-bio">B.Tech AI &amp; Data Science @ Chennai Institute of Technology  ·  GSSoC &apos;26  ·  NVIDIA 6G Dev Program</text>
+    <text x="24" y="94" class="hero-name">KAMESHWAR M</text>
+    <text x="25" y="120" class="mono hero-role">AI/ML &amp; Backend Engineer · Inference Systems</text>
+    <text x="25" y="148" class="hero-bio">Building low-latency local LLM pipelines, calibrated ML frameworks,</text>
+    <text x="25" y="168" class="hero-bio">and backend APIs. B.Tech AI &amp; DS @ CIT · GSSoC &apos;26 · NVIDIA 6G.</text>
 
     <!-- Bottom Telemetry Bar -->
-    <rect x="32" y="202" width="816" height="52" rx="10" fill="#0D1117" fill-opacity="0.78" stroke="#2B333F" stroke-width="1" />
+    <rect x="22" y="194" width="516" height="62" rx="10" fill="#0D1117" fill-opacity="0.8" stroke="#2B333F" stroke-width="1" />
 
-    <g transform="translate(52, 224)">
+    <g transform="translate(36, 221)">
       <text x="0" y="0" class="mono metric-val">503+</text>
-      <text x="0" y="17" class="metric-lbl">GitHub Commits (1Y)</text>
+      <text x="0" y="18" class="metric-lbl">Commits (1Y)</text>
     </g>
-    <line x1="215" y1="212" x2="215" y2="244" stroke="#2B333F" stroke-width="1" />
+    <line x1="146" y1="205" x2="146" y2="245" stroke="#2B333F" stroke-width="1" />
 
-    <g transform="translate(238, 224)">
+    <g transform="translate(160, 221)">
       <text x="0" y="0" class="mono metric-val">473 Solved</text>
-      <text x="0" y="17" class="metric-lbl">LeetCode · 1744 Peak</text>
+      <text x="0" y="18" class="metric-lbl">LeetCode · 1744 Peak</text>
     </g>
-    <line x1="432" y1="212" x2="432" y2="244" stroke="#2B333F" stroke-width="1" />
+    <line x1="306" y1="205" x2="306" y2="245" stroke="#2B333F" stroke-width="1" />
 
-    <g transform="translate(455, 224)">
+    <g transform="translate(320, 221)">
       <text x="0" y="0" class="mono metric-val">3× Finalist</text>
-      <text x="0" y="17" class="metric-lbl">National Hackathons</text>
+      <text x="0" y="18" class="metric-lbl">Hackathons</text>
     </g>
-    <line x1="635" y1="212" x2="635" y2="244" stroke="#2B333F" stroke-width="1" />
+    <line x1="436" y1="205" x2="436" y2="245" stroke="#2B333F" stroke-width="1" />
 
-    <g transform="translate(658, 224)">
-      <text x="0" y="0" class="mono metric-val">8.7 / 10.0</text>
-      <text x="0" y="17" class="metric-lbl">B.Tech AI &amp; DS GPA</text>
+    <g transform="translate(450, 221)">
+      <text x="0" y="0" class="mono metric-val">8.7/10</text>
+      <text x="0" y="18" class="metric-lbl">B.Tech GPA</text>
     </g>
   </g>
 </svg>
