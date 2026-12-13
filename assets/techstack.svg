@@ -1,0 +1,144 @@
+<svg width="880" height="246" viewBox="0 0 880 246" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical Stack">
+  <style>
+  :root {
+    --bg: #0D1117;
+    --surface: #131922;
+    --surface-2: #161E29;
+    --border: #2B333F;
+    --border-accent: #1F4E5F;
+    --text-primary: #F0F6FC;
+    --text-secondary: #9CA3AF;
+    --text-muted: #6E7681;
+    --cyan: #22D3EE;
+    --blue: #3B82F6;
+    --emerald: #10B981;
+    --indigo: #818CF8;
+    --amber: #F59E0B;
+    --pink: #F472B6;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  text {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono {
+    font-family: var(--font-mono);
+  }
+  @keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+  }
+  @keyframes pulseRing {
+    0% { opacity: 0.7; r: 4; }
+    100% { opacity: 0; r: 10; }
+  }
+  @keyframes flowTrace {
+    0% { stroke-dashoffset: 240; }
+    100% { stroke-dashoffset: 0; }
+  }
+  @keyframes shimmerBar {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 0.45; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+    .sec-eyebrow { font-size: 11px; font-weight: 700; fill: #22D3EE; letter-spacing: 1.4px; }
+    .stack-card { fill: #11161E; stroke: #2B333F; stroke-width: 1; }
+    .col-title { font-size: 11px; font-weight: 700; fill: #E6EDF3; letter-spacing: 0.9px; }
+    .item-pill { fill: #161E29; stroke: #252E3A; stroke-width: 1; }
+    .item-txt { font-size: 11.5px; fill: #C9D1D9; }
+  </style>
+  <text x="2" y="14" class="mono sec-eyebrow">03 // TECHNICAL STACK</text>
+  
+  <g transform="translate(0, 28)">
+    <rect width="211" height="214" rx="12" class="stack-card" />
+    <rect x="14" y="16" width="3" height="16" rx="1.5" fill="#22D3EE" />
+    <text x="24" y="28" class="mono col-title">LANGUAGES</text>
+    <line x1="14" y1="44" x2="197" y2="44" stroke="#212832" stroke-width="1" />
+    
+    <rect x="14" y="58" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="70" r="3.2" fill="#3776AB" />
+    <text x="36" y="73.8" class="mono item-txt">Python</text>
+    <rect x="14" y="88" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="100" r="3.2" fill="#F7DF1E" />
+    <text x="36" y="103.8" class="mono item-txt">JavaScript</text>
+    <rect x="14" y="118" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="130" r="3.2" fill="#3178C6" />
+    <text x="36" y="133.8" class="mono item-txt">TypeScript</text>
+    <rect x="14" y="148" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="160" r="3.2" fill="#00599C" />
+    <text x="36" y="163.8" class="mono item-txt">C++</text>
+    <rect x="14" y="178" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="190" r="3.2" fill="#4479A1" />
+    <text x="36" y="193.8" class="mono item-txt">SQL</text>
+  </g>
+  <g transform="translate(223, 28)">
+    <rect width="211" height="214" rx="12" class="stack-card" />
+    <rect x="14" y="16" width="3" height="16" rx="1.5" fill="#3B82F6" />
+    <text x="24" y="28" class="mono col-title">BACKEND &amp; APIS</text>
+    <line x1="14" y1="44" x2="197" y2="44" stroke="#212832" stroke-width="1" />
+    
+    <rect x="14" y="58" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="70" r="3.2" fill="#009688" />
+    <text x="36" y="73.8" class="mono item-txt">FastAPI</text>
+    <rect x="14" y="88" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="100" r="3.2" fill="#E6EDF3" />
+    <text x="36" y="103.8" class="mono item-txt">Flask</text>
+    <rect x="14" y="118" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="130" r="3.2" fill="#339933" />
+    <text x="36" y="133.8" class="mono item-txt">Node.js</text>
+    <rect x="14" y="148" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="160" r="3.2" fill="#9CA3AF" />
+    <text x="36" y="163.8" class="mono item-txt">Express</text>
+    <rect x="14" y="178" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="190" r="3.2" fill="#3B82F6" />
+    <text x="36" y="193.8" class="mono item-txt">REST / Auth</text>
+  </g>
+  <g transform="translate(446, 28)">
+    <rect width="211" height="214" rx="12" class="stack-card" />
+    <rect x="14" y="16" width="3" height="16" rx="1.5" fill="#818CF8" />
+    <text x="24" y="28" class="mono col-title">AI / ML &amp; INFERENCE</text>
+    <line x1="14" y1="44" x2="197" y2="44" stroke="#212832" stroke-width="1" />
+    
+    <rect x="14" y="58" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="70" r="3.2" fill="#22D3EE" />
+    <text x="36" y="73.8" class="mono item-txt">llama.cpp</text>
+    <rect x="14" y="88" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="100" r="3.2" fill="#818CF8" />
+    <text x="36" y="103.8" class="mono item-txt">DeepSeek-R1</text>
+    <rect x="14" y="118" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="130" r="3.2" fill="#F7931E" />
+    <text x="36" y="133.8" class="mono item-txt">Scikit-learn</text>
+    <rect x="14" y="148" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="160" r="3.2" fill="#A78BFA" />
+    <text x="36" y="163.8" class="mono item-txt">LightGBM / XGB</text>
+    <rect x="14" y="178" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="190" r="3.2" fill="#F472B6" />
+    <text x="36" y="193.8" class="mono item-txt">OCR / Gemini AI</text>
+  </g>
+  <g transform="translate(669, 28)">
+    <rect width="211" height="214" rx="12" class="stack-card" />
+    <rect x="14" y="16" width="3" height="16" rx="1.5" fill="#10B981" />
+    <text x="24" y="28" class="mono col-title">DATA, UI &amp; TOOLS</text>
+    <line x1="14" y1="44" x2="197" y2="44" stroke="#212832" stroke-width="1" />
+    
+    <rect x="14" y="58" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="70" r="3.2" fill="#61DAFB" />
+    <text x="36" y="73.8" class="mono item-txt">React / Vite</text>
+    <rect x="14" y="88" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="100" r="3.2" fill="#4169E1" />
+    <text x="36" y="103.8" class="mono item-txt">PostgreSQL</text>
+    <rect x="14" y="118" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="130" r="3.2" fill="#3ECF8E" />
+    <text x="36" y="133.8" class="mono item-txt">Supabase</text>
+    <rect x="14" y="148" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="160" r="3.2" fill="#FFCA28" />
+    <text x="36" y="163.8" class="mono item-txt">Firebase</text>
+    <rect x="14" y="178" width="183" height="24" rx="6" class="item-pill" />
+    <circle cx="26" cy="190" r="3.2" fill="#F05032" />
+    <text x="36" y="193.8" class="mono item-txt">Git · Postman</text>
+  </g>
+</svg>

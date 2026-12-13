@@ -1,141 +1,75 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,55:123B5D,100:0891B2&height=170&section=header&text=KAMESHWAR%20M&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20%20%7C%20%20BACKEND%20%20%7C%20%20INFERENCE&descAlignY=60&descSize=14" width="100%" alt="Kameshwar M" />
+<img src="./assets/hero.svg" width="100%" alt="Kameshwar M — AI/ML & Backend Engineer" />
 
-**AI/ML & Backend Developer | Inference Engineering | Problem Solving**
+<br/><br/>
 
-Building useful software, exploring applied AI, and learning to design reliable systems.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kameshwar-m-2007-9-6-cit)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kameshwar692007-cmd)
-[![LeetCode](https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/kameshwar_m)
-[![Email](https://img.shields.io/badge/Email-BE123C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kameshwar692007@gmail.com)
+<a href="https://www.linkedin.com/in/kameshwar-m-2007-9-6-cit"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/kameshwar_m"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:kameshwar692007@gmail.com"><img src="https://img.shields.io/badge/Email_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/kameshwar692007-cmd?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161E29?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Repositories" /></a>
 
 </div>
-
----
-
-## ABOUT
-
-B.Tech Artificial Intelligence and Data Science student at **Chennai Institute of Technology**. Interested in backend engineering, applied machine learning, and model inference.
-
-I enjoy turning ideas into working applications, understanding the engineering decisions behind them, and collaborating with teams to ship useful products.
-
-- **Current roles:** Team Lead at Annexra · Inference Engineer Intern at Tamil Nadu Volunteers
-- **Focus:** Backend development · AI/ML applications · Model inference
-- **Problem solving:** 400+ LeetCode problems · 1700+ contest rating
-- **Communities:** GSSoC · Tezos Nexus CIT · GDG on Campus
-- **Currently exploring:** Lightweight LLM deployment · API design · Backend systems
-
-## EXPERIENCE
-
-### Team Lead — Annexra
-- Lead a team of interns across technical and non-technical work.
-- Coordinate development and project delivery across multiple products.
-- Contribute to backend development, project execution, and technical reviews.
-
-### Inference Engineer Intern — Tamil Nadu Volunteers
-- Working on the feasibility and implementation of a cost-conscious AI chatbot MVP.
-- Exploring local LLM inference and API integration using DeepSeek-R1 Distill, llama.cpp, Flask, and React.
-- Building a practical prototype to evaluate before future scaling.
-
-## PROJECTS
-
-### [TNV AI Chatbot](https://github.com/kameshwar692007-cmd/TNV-ai-chatbot)
-A lightweight chatbot MVP using a locally hosted language model and an authenticated API.
-
-**Python · Flask · React · llama.cpp**
-
-### [EQUI-LOAN](https://github.com/kameshwar692007-cmd/EQUI-LOAN)
-An ML framework exploring loan-risk prediction, model calibration, fairness evaluation, and confidence-based abstention.
-
-**Python · Scikit-learn · LightGBM · XGBoost**
-
-### [Nomad's Province](https://github.com/kameshwar692007-cmd/NOMADS-WEBSITE)
-A web platform for an esports, game-development, creator, and campus community.
-
-**React · Vite · Supabase**
-
-### [Aarogya File](https://github.com/kameshwar692007-cmd/Aarogya-File)
-A digital health-record organiser with document processing and AI-assisted features.
-
-**React · FastAPI · OCR · Firebase**
-
-### [Zero Dump](https://github.com/kameshwar692007-cmd/ZERO-DUMP)
-A community-focused waste-management platform for reporting dumping and finding disposal resources.
-
-**Python · Firebase · Supabase**
-
-## TECH STACK
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Backend and databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-555555?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-555555?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**AI/ML and tools**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-## GITHUB STATS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kameshwar692007-cmd&show_icons=true&hide_border=true&bg_color=161B22&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&include_all_commits=true" width="100%" alt="GitHub statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kameshwar692007-cmd&layout=compact&hide_border=true&bg_color=161B22&title_color=58A6FF&text_color=E6EDF3" width="100%" alt="Most used languages" />
-
-</div>
-
-## LEETCODE
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/400%2B-Problems%20Solved-16A34A?style=for-the-badge&logo=leetcode&logoColor=white" alt="400 plus problems solved" />
-<img src="https://img.shields.io/badge/1700%2B-Contest%20Rating-2563EB?style=for-the-badge" alt="1700 plus contest rating" />
 
 <br/>
 
-[**Visit my LeetCode profile →**](https://leetcode.com/kameshwar_m)
-
+<div align="center">
+<img src="./assets/experience.svg" width="100%" alt="Experience and Leadership" />
 </div>
 
-## ACHIEVEMENTS
-
-- **3× National Hackathon Finalist**
-- **NVIDIA 6G Developer Program** — selected participant
-- **GirlScript Summer of Code 2026** — contributor
-- **EduSkills Siemens Data Science Master Internship**
-- **JLPT N5** — certified
-
-## EDUCATION
-
-**B.Tech — Artificial Intelligence and Data Science**  
-Chennai Institute of Technology
-
-**GPA: 8.7 / 10.0**
-
----
+<br/>
 
 <div align="center">
+<img src="./assets/sec-projects.svg" width="100%" alt="Featured Engineering" />
+</div>
 
-**Always learning. Always building.**
+<p align="center">
+  <a href="https://github.com/kameshwar692007-cmd/TNV-ai-chatbot"><img src="./assets/proj-tnv.svg" width="49%" alt="TNV AI Chatbot" /></a>&nbsp;
+  <a href="https://github.com/kameshwar692007-cmd/MULE-NET"><img src="./assets/proj-mulenet.svg" width="49%" alt="MuleNet Financial Crime Intelligence" /></a>
+</p>
 
-Open to meaningful collaborations and opportunities to build useful technology.
+<p align="center">
+  <a href="https://github.com/kameshwar692007-cmd/EQUI-LOAN"><img src="./assets/proj-equiloan.svg" width="49%" alt="EquiLoan ML Framework" /></a>&nbsp;
+  <a href="https://github.com/kameshwar692007-cmd/Aarogya-File"><img src="./assets/proj-aarogya.svg" width="49%" alt="Aarogya File Health Organizer" /></a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/kameshwar692007-cmd/NOMADS-WEBSITE"><img src="./assets/proj-nomads.svg" width="49%" alt="Nomad's Province Platform" /></a>&nbsp;
+  <a href="https://github.com/kameshwar692007-cmd/ZERO-DUMP"><img src="./assets/proj-zerodump.svg" width="49%" alt="Zero Dump Civic Platform" /></a>
+</p>
+
+<br/>
+
+<div align="center">
+<img src="./assets/techstack.svg" width="100%" alt="Technical Stack" />
+</div>
+
+<br/>
+
+<div align="center">
+<img src="./assets/credentials.svg" width="100%" alt="Achievements and Education" />
+</div>
+
+<br/>
+
+<div align="center">
+<img src="./assets/sec-telemetry.svg" width="100%" alt="Live GitHub and LeetCode Telemetry" />
+</div>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kameshwar692007-cmd&show_icons=true&hide_border=false&border_color=2B333F&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=E6EDF3&include_all_commits=true&border_radius=12" width="48.5%" alt="GitHub Statistics" />&nbsp;
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kameshwar692007-cmd&background=0D1117&border=2B333F&stroke=2B333F&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideNums=E6EDF3&currStreakNum=F0F6FC&dates=8B949E&sideLabels=8B949E&border_radius=12" width="50%" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/kameshwar_m"><img src="https://leetcard.jacoblin.cool/kameshwar_m?theme=dark&border=2&radius=12" width="56%" alt="LeetCode Stats" /></a>&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kameshwar692007-cmd&layout=compact&hide_border=false&border_color=2B333F&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&border_radius=12" width="42%" alt="Top Languages" />
+</p>
+
+<br/>
+
+<div align="center">
+<a href="mailto:kameshwar692007@gmail.com">
+  <img src="./assets/footer.svg" width="100%" alt="Always learning. Always building." />
+</a>
 </div>

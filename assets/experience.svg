@@ -1,0 +1,109 @@
+<svg width="880" height="228" viewBox="0 0 880 228" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience and Leadership">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0E131A" />
+    </linearGradient>
+  </defs>
+  <style>
+  :root {
+    --bg: #0D1117;
+    --surface: #131922;
+    --surface-2: #161E29;
+    --border: #2B333F;
+    --border-accent: #1F4E5F;
+    --text-primary: #F0F6FC;
+    --text-secondary: #9CA3AF;
+    --text-muted: #6E7681;
+    --cyan: #22D3EE;
+    --blue: #3B82F6;
+    --emerald: #10B981;
+    --indigo: #818CF8;
+    --amber: #F59E0B;
+    --pink: #F472B6;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  text {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono {
+    font-family: var(--font-mono);
+  }
+  @keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+  }
+  @keyframes pulseRing {
+    0% { opacity: 0.7; r: 4; }
+    100% { opacity: 0; r: 10; }
+  }
+  @keyframes flowTrace {
+    0% { stroke-dashoffset: 240; }
+    100% { stroke-dashoffset: 0; }
+  }
+  @keyframes shimmerBar {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 0.45; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+    .sec-eyebrow { font-size: 11px; font-weight: 700; fill: #22D3EE; letter-spacing: 1.4px; }
+    .card { fill: url(#cardBg); stroke: #2B333F; stroke-width: 1; }
+    .role-title { font-size: 16px; font-weight: 700; fill: #F0F6FC; }
+    .org-name { font-size: 13px; font-weight: 600; fill: #22D3EE; }
+    .tag-box { fill: #161E29; stroke: #2B333F; stroke-width: 1; }
+    .tag-txt { font-size: 10px; font-weight: 600; fill: #9CA3AF; letter-spacing: 0.4px; }
+    .bullet-dot { fill: #22D3EE; }
+    .bullet-txt { font-size: 12.5px; fill: #C9D1D9; }
+    .accent-bar-1 { fill: #3B82F6; }
+    .accent-bar-2 { fill: #22D3EE; }
+  </style>
+
+  <text x="2" y="14" class="mono sec-eyebrow">01 // EXPERIENCE &amp; LEADERSHIP</text>
+
+  <!-- Card 1: Annexra -->
+  <g transform="translate(0, 28)">
+    <rect width="430" height="196" rx="12" class="card" />
+    <rect x="0" y="16" width="3" height="36" rx="1.5" class="accent-bar-1" />
+    <text x="22" y="34" class="role-title">Team Lead</text>
+    <text x="22" y="53" class="mono org-name">Annexra</text>
+    <rect x="260" y="22" width="150" height="22" rx="6" class="tag-box" />
+    <text x="272" y="36.5" class="mono tag-txt">LEADERSHIP · BACKEND</text>
+
+    <line x1="22" y1="70" x2="408" y2="70" stroke="#212832" stroke-width="1" />
+
+    <circle cx="26" cy="94" r="2.5" class="bullet-dot" />
+    <text x="38" y="98" class="bullet-txt">Lead cross-functional interns across technical &amp; ops tracks</text>
+
+    <circle cx="26" cy="126" r="2.5" class="bullet-dot" />
+    <text x="38" y="130" class="bullet-txt">Coordinate multi-product sprint execution and delivery</text>
+
+    <circle cx="26" cy="158" r="2.5" class="bullet-dot" />
+    <text x="38" y="162" class="bullet-txt">Drive backend development, API design &amp; technical reviews</text>
+  </g>
+
+  <!-- Card 2: Tamil Nadu Volunteers -->
+  <g transform="translate(450, 28)">
+    <rect width="430" height="196" rx="12" class="card" />
+    <rect x="0" y="16" width="3" height="36" rx="1.5" class="accent-bar-2" />
+    <text x="22" y="34" class="role-title">Inference Engineer Intern</text>
+    <text x="22" y="53" class="mono org-name">Tamil Nadu Volunteers</text>
+    <rect x="256" y="22" width="154" height="22" rx="6" class="tag-box" />
+    <text x="267" y="36.5" class="mono tag-txt">LOCAL LLM · INFERENCE</text>
+
+    <line x1="22" y1="70" x2="408" y2="70" stroke="#212832" stroke-width="1" />
+
+    <circle cx="26" cy="94" r="2.5" class="bullet-dot" />
+    <text x="38" y="98" class="bullet-txt">Engineered cost-conscious, privacy-first AI chatbot MVP</text>
+
+    <circle cx="26" cy="126" r="2.5" class="bullet-dot" />
+    <text x="38" y="130" class="bullet-txt">Deployed 4-bit quantized DeepSeek-R1 Distill via llama.cpp</text>
+
+    <circle cx="26" cy="158" r="2.5" class="bullet-dot" />
+    <text x="38" y="162" class="bullet-txt">Built secured Flask inference API wired to a React frontend</text>
+  </g>
+</svg>

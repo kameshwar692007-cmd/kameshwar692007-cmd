@@ -1,0 +1,65 @@
+<svg width="880" height="86" viewBox="0 0 880 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Always learning, always building">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <style>
+  :root {
+    --bg: #0D1117;
+    --surface: #131922;
+    --surface-2: #161E29;
+    --border: #2B333F;
+    --border-accent: #1F4E5F;
+    --text-primary: #F0F6FC;
+    --text-secondary: #9CA3AF;
+    --text-muted: #6E7681;
+    --cyan: #22D3EE;
+    --blue: #3B82F6;
+    --emerald: #10B981;
+    --indigo: #818CF8;
+    --amber: #F59E0B;
+    --pink: #F472B6;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  text {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono {
+    font-family: var(--font-mono);
+  }
+  @keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+  }
+  @keyframes pulseRing {
+    0% { opacity: 0.7; r: 4; }
+    100% { opacity: 0; r: 10; }
+  }
+  @keyframes flowTrace {
+    0% { stroke-dashoffset: 240; }
+    100% { stroke-dashoffset: 0; }
+  }
+  @keyframes shimmerBar {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 0.45; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+    .fcard { fill: #0E131B; stroke: #2B333F; stroke-width: 1; }
+    .ftitle { font-size: 14.5px; font-weight: 700; fill: #F0F6FC; }
+    .fsub { font-size: 12px; fill: #8B949E; }
+    .fcmd { font-size: 11.5px; fill: #22D3EE; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="85" rx="12" class="fcard" />
+  <rect x="0" y="83.5" width="880" height="2.5" rx="1.2" fill="url(#footGrad)" />
+  <text x="26" y="36" class="ftitle">Always learning. Always building.</text>
+  <text x="26" y="57" class="fsub">Open to SWE, Backend, and Applied AI/ML internships &amp; full-time engineering opportunities.</text>
+  <text x="640" y="48" class="mono fcmd">$ ping kameshwar692007@gmail.com</text>
+</svg>
