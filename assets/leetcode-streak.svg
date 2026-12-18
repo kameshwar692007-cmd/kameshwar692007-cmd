@@ -27,7 +27,7 @@
 
   <!-- Top Header -->
   <text x="18" y="25" class="mono hdr">LEETCODE DAILY STREAK</text>
-  <text x="392" y="25" text-anchor="end" class="mono sub">966 submissions (1Y)</text>
+  <text x="392" y="25" text-anchor="end" class="mono sub">973 submissions (1Y)</text>
   <line x1="18" y1="35" x2="392" y2="35" stroke="#1F2733" stroke-width="1" />
 
   <!-- Left Column: Active Days -->
