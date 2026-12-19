@@ -43,9 +43,9 @@
   <!-- Flame badge -->
   <circle cx="205" cy="53" r="8" fill="#0D1117" />
   <path d="M205 46.5 C207 49 209 51 209 53.5 C209 55.8 207.2 57.5 205 57.5 C202.8 57.5 201 55.8 201 53.5 C201 51.8 202 50.2 203.2 49 C203.4 50.5 204.2 51.2 204.2 51.2 C204.2 51.2 204 48.5 205 46.5 Z" fill="#F59E0B" />
-  <text x="205" y="93" text-anchor="middle" class="cur-num">1</text>
+  <text x="205" y="93" text-anchor="middle" class="cur-num">0</text>
   <text x="205" y="136" text-anchor="middle" class="cur-lbl">Current Streak</text>
-  <text x="205" y="153" text-anchor="middle" class="sub">Dec 17</text>
+  <text x="205" y="153" text-anchor="middle" class="sub">Solve today</text>
 
   <line x1="272" y1="54" x2="272" y2="154" stroke="#212832" stroke-width="1" />
 
